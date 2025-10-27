@@ -1,0 +1,21 @@
+:root {
+  --bs-purple-dark: #4B0082;
+  --bs-purple-light: #C8A2C8;
+  --bs-purple-bg: #6f42c1;
+}
+
+.bg-purple-dark {
+  background-color: var(--bs-purple-dark);
+}
+
+.bg-purple-light {
+  background-color: var(--bs-purple-light);
+}
+
+.bg-purple-bg {
+  background-color: var(--bs-purple-bg);
+}
+
+.text-white {
+  color: white;
+}
